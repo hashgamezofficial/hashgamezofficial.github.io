@@ -2815,3 +2815,6 @@ thegermanemedia.com, 1057, RESELLER
 triplelift.com, 14928, RESELLER, 6c33edb13117fd86
 triplelift.com, 14928-EB, RESELLER, 6c33edb13117fd86
 sharethrough.com, 6058, RESELLER, 060d053dcf45cbf3
+bigo.sg,pwwaleu7nf,DIRECT
+anzu.io,6b0c1f154ccbca1ee9632167,RESELLER
+truvid.com, 2831, RESELLER
